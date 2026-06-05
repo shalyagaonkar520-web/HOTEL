@@ -1,0 +1,6 @@
+{
+  "name": "Nocturne",
+  "description": "Premium drinks menu and ordering portal for The Penthouse Lounge, featuring seamless visitor tracking, instant webhook integrations, and order redirection to WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

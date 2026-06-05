@@ -1,0 +1,32 @@
+{
+  "visitors": [
+    {
+      "name": "SHALYA",
+      "timestamp": "2026-06-05T07:34:53.215Z"
+    }
+  ],
+  "orders": [
+    {
+      "customer": "SHALYA (Room 101)",
+      "items": "• Royal Stag (750ml) x 1 - ₹820",
+      "amount": 830,
+      "timestamp": "2026-06-05T07:35:05.715Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "tgz2xk4",
+      "type": "ORDER",
+      "title": "New Order Submitted",
+      "message": "NEW ORDER\n\nCustomer: SHALYA (Room 101)\n\nProducts:\n• Royal Stag (750ml) x 1 - ₹820\n\nTotal:\n₹830",
+      "timestamp": "2026-06-05T07:35:05.717Z"
+    },
+    {
+      "id": "v5416y0",
+      "type": "VISITOR",
+      "title": "New Visitor Entry Captured",
+      "message": "NEW VISITOR\n\nName: SHALYA\nTime: 6/5/2026, 1:04:53 PM IST",
+      "timestamp": "2026-06-05T07:34:54.363Z"
+    }
+  ]
+}
